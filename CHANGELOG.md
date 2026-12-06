@@ -1,8 +1,14 @@
 # Changelog
 
-> Requires oks-ui ^1.6.0
+> Requires oks-ui ^1.7.0
 
 ## [Unreleased]
+
+## [1.0.2] — 2026-12-06
+
+### Changed
+
+- Updated to oks-ui `^1.7.0` (from `^1.6.0`).
 
 ## [1.0.1] — 2026-11-10
 
